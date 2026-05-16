@@ -1,0 +1,40 @@
+{
+  "embedding_layout": "row-major [vocab_size, embedding_dim]; lookup by text id, then transpose/build Core ML input [1, embedding_dim, 300]",
+  "exports": [
+    {
+      "dtype_f32_bin": "float32 little-endian raw row-major",
+      "dtype_fp16_bin": "float16 little-endian raw row-major",
+      "dtype_npy": "float32",
+      "files": {
+        "f32_bin": "text_embed_dp.f32.bin",
+        "fp16_bin": "text_embed_dp.fp16.bin",
+        "npy": "text_embed_dp.npy"
+      },
+      "initializer": "tts.dp.sentence_encoder.text_embedder.char_embedder.weight",
+      "shape": [
+        82,
+        64
+      ],
+      "source_model": "duration_predictor.onnx",
+      "stage": "duration_predictor"
+    },
+    {
+      "dtype_f32_bin": "float32 little-endian raw row-major",
+      "dtype_fp16_bin": "float16 little-endian raw row-major",
+      "dtype_npy": "float32",
+      "files": {
+        "f32_bin": "text_embed_te.f32.bin",
+        "fp16_bin": "text_embed_te.fp16.bin",
+        "npy": "text_embed_te.npy"
+      },
+      "initializer": "tts.ttl.text_encoder.text_embedder.char_embedder.weight",
+      "shape": [
+        82,
+        256
+      ],
+      "source_model": "text_encoder.onnx",
+      "stage": "text_encoder"
+    }
+  ],
+  "max_text_len": 300
+}

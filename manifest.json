@@ -1,0 +1,307 @@
+{
+  "configuration": {
+    "latent_length": 288,
+    "max_seconds": 20,
+    "max_text_len": 300,
+    "minimum_deployment_target": "iOS16"
+  },
+  "files": [
+    {
+      "bytes": 136,
+      "path": ".gitattributes",
+      "sha256": "db5cc32a5bae8862442c3e33f4358572ba86b292b879d14f84e9d547b8a41309"
+    },
+    {
+      "bytes": 2317,
+      "path": ".github/workflows/ci.yml",
+      "sha256": "6f35f09dbd7c565a9b64230541f0d3bc4970714e518399870a31cb7530a2aceb"
+    },
+    {
+      "bytes": 464,
+      "path": ".gitignore",
+      "sha256": "0e296c32594be72861261e1fab3255f3126e66e31f7913c09764eb4ff6e28885"
+    },
+    {
+      "bytes": 1718,
+      "path": "CHANGELOG.md",
+      "sha256": "b28be824b469efcdbc62774c39bb0399bb78ac52a0a6d033d8f94e36a874502a"
+    },
+    {
+      "bytes": 1072,
+      "path": "LICENSE",
+      "sha256": "ef493baf12d1b41698f3acb37515fc821b604699cc4f7ea9a0f65ced334f7fb9"
+    },
+    {
+      "bytes": 571,
+      "path": "MODEL_LICENSE.md",
+      "sha256": "2192349591a04c9e7f41c9b637a4c734b8e08e8e9f6adee032f20c9d642be11d"
+    },
+    {
+      "bytes": 568,
+      "path": "NOTICE",
+      "sha256": "e8f5fc1ce8a3c9d5a344b29d9e56fee10feda0bddfd6ac7f73cda9109e3d8041"
+    },
+    {
+      "bytes": 627,
+      "path": "Package.swift",
+      "sha256": "5d686081471827d54f3524eb9983064360f7829c988403ea2ad34e31c39a325a"
+    },
+    {
+      "bytes": 10616,
+      "path": "README.md",
+      "sha256": "d2849e142651e647ebb2c785a718da0919e47bf7d8a4382aa77323ec24f93150"
+    },
+    {
+      "bytes": 9193,
+      "path": "Sources/SupertonicV1CoreML/SupertonicV1CoreMLPipeline.swift",
+      "sha256": "ab6c6151130d13b61ab86b2e728e733def617086c4c9e4a53065d488c0aa869c"
+    },
+    {
+      "bytes": 1680,
+      "path": "UPSTREAM.md",
+      "sha256": "1449eaade5b8c7c05d12331602d8db1e2a3d910f4bd08e798c77c9d7b4bb92ca"
+    },
+    {
+      "bytes": 989,
+      "path": "docs/compatibility.md",
+      "sha256": "a44704cd59c29a532087959a5d52058794c9c4e1c7db26d6b650300f7907e2cc"
+    },
+    {
+      "bytes": 876,
+      "path": "docs/publishing.md",
+      "sha256": "ad69da8dc5736c1653dcbb9c863831a3ed63a4551f16f0015ced7fc82320578b"
+    },
+    {
+      "bytes": 2360,
+      "path": "docs/runtime-contract.md",
+      "sha256": "6d3915a71cf64dc9e89a266a7ae8d3541d6ab034639eb523282b1d1ccf9874d4"
+    },
+    {
+      "bytes": 3253,
+      "path": "huggingface/README.md",
+      "sha256": "a089b954a5b6b47a62eead271e48df361c626eeb5aafd3fc22b7a2703c640b92"
+    },
+    {
+      "bytes": 147636,
+      "path": "models/supertonic-v1/coreml/duration_predictor_mlprogram.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "sha256": "0c90bb1cc27017f43f92c1a21a61c9c3bcdacb3de4e3c9c52806af6bc8844620"
+    },
+    {
+      "bytes": 1183232,
+      "path": "models/supertonic-v1/coreml/duration_predictor_mlprogram.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "sha256": "f41b993b65b9c979a8d577fce2e2cfeddc60eaadc43bf234c661a001ea0ca282"
+    },
+    {
+      "bytes": 617,
+      "path": "models/supertonic-v1/coreml/duration_predictor_mlprogram.mlpackage/Manifest.json",
+      "sha256": "67eab9709ca2cc9587f39ecff7ea4678614ebb2332299cae8b1a19ff53726be5"
+    },
+    {
+      "bytes": 213749,
+      "path": "models/supertonic-v1/coreml/text_encoder_mlprogram.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "sha256": "fad7b4d56d1868d334fd9b30c161a882aefb04ef5c72d00b2ca734213b694dd3"
+    },
+    {
+      "bytes": 14893504,
+      "path": "models/supertonic-v1/coreml/text_encoder_mlprogram.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "sha256": "78ac206603b75d3e5a0b5add690d878b13f1e1870eac85fa7d972cefb870ddae"
+    },
+    {
+      "bytes": 617,
+      "path": "models/supertonic-v1/coreml/text_encoder_mlprogram.mlpackage/Manifest.json",
+      "sha256": "91d74488cce021f710e5a4436abd347d44424d02c74ccd0119e5e8bddc3c7c2e"
+    },
+    {
+      "bytes": 555924,
+      "path": "models/supertonic-v1/coreml/vector_estimator_mlprogram.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "sha256": "02b8cd6c137b7ef9520b2f384af1b7e0c1b2f3e55f107eb94075ce15156be42a"
+    },
+    {
+      "bytes": 67029440,
+      "path": "models/supertonic-v1/coreml/vector_estimator_mlprogram.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "sha256": "66ba9754e44f242ba67df59293a1fc446f2068d5b99ec14edde2ef26e11d9027"
+    },
+    {
+      "bytes": 617,
+      "path": "models/supertonic-v1/coreml/vector_estimator_mlprogram.mlpackage/Manifest.json",
+      "sha256": "ae7dfd902e40fdf333f77363fb0c13e142c0bc834b18b9fb14e1993a8d36054e"
+    },
+    {
+      "bytes": 146779,
+      "path": "models/supertonic-v1/coreml/vocoder_mlprogram.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "sha256": "e3bb38cf4f67da83d0dc23003e20af8acdac98a3f81f2c122b66ef213fb06562"
+    },
+    {
+      "bytes": 50672512,
+      "path": "models/supertonic-v1/coreml/vocoder_mlprogram.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "sha256": "b45e4c17a45cc4de30dcedae9f662548aa35f8f9763632c342b8bbef3089fcee"
+    },
+    {
+      "bytes": 617,
+      "path": "models/supertonic-v1/coreml/vocoder_mlprogram.mlpackage/Manifest.json",
+      "sha256": "9fb571d67e632563d8265f129e5121fa69be7da8f5c30e6e47d7a4d9002bf9dc"
+    },
+    {
+      "bytes": 118,
+      "path": "requirements.txt",
+      "sha256": "006f34f768aa0de99ddc13fd39085eba4e5f3dc95c07eaf806b081622e85a816"
+    },
+    {
+      "bytes": 1245,
+      "path": "resources/supertonic-v1/embeddings/TEXT_EMBEDDINGS.json",
+      "sha256": "c2b93c8b831699d7fad8b1aa51f377567779ca8a8a10e09a374873ee39602f72"
+    },
+    {
+      "bytes": 20992,
+      "path": "resources/supertonic-v1/embeddings/text_embed_dp.f32.bin",
+      "sha256": "5f68c4326aff54de2159de5782c8376cb54dac068d931185bf1890d9edc3c734"
+    },
+    {
+      "bytes": 10496,
+      "path": "resources/supertonic-v1/embeddings/text_embed_dp.fp16.bin",
+      "sha256": "fa124d43084a0e91213b1c4133f856ee3d1435a1faf11c68d36273725413bcab"
+    },
+    {
+      "bytes": 21120,
+      "path": "resources/supertonic-v1/embeddings/text_embed_dp.npy",
+      "sha256": "59976db4ea88dcde319e4e0124c67a84fb221c05c4be2e9528f6dcf9c2ef6436"
+    },
+    {
+      "bytes": 83968,
+      "path": "resources/supertonic-v1/embeddings/text_embed_te.f32.bin",
+      "sha256": "567b55fb3b80067e19616b5a597cb473313eb94361aeb39a219835ef034fce21"
+    },
+    {
+      "bytes": 41984,
+      "path": "resources/supertonic-v1/embeddings/text_embed_te.fp16.bin",
+      "sha256": "68d4c15c61c1fe5af4d5a8868e3536a7a187da4b110d35462abde4869bfbe1da"
+    },
+    {
+      "bytes": 84096,
+      "path": "resources/supertonic-v1/embeddings/text_embed_te.npy",
+      "sha256": "cdf0ec74e9a72be618f643a56523b09631358dfc60cd883f24f8a35385ea9d6e"
+    },
+    {
+      "bytes": 1500789,
+      "path": "resources/supertonic-v1/onnx/duration_predictor.onnx",
+      "sha256": "b861580c56a0cba2a2b82aa697ecb3c5a163c3240c60a0ddfac369d21d054092"
+    },
+    {
+      "bytes": 27348373,
+      "path": "resources/supertonic-v1/onnx/text_encoder.onnx",
+      "sha256": "ba0c8ea74aeb5df00d21a89b8d47c71317f47120232e3deef95024dba37dbd88"
+    },
+    {
+      "bytes": 8645,
+      "path": "resources/supertonic-v1/onnx/tts.json",
+      "sha256": "4dac5f986698a3ace9a97ea2545d43f6c8ba120d25e005f8c905128281be9b6d"
+    },
+    {
+      "bytes": 262144,
+      "path": "resources/supertonic-v1/onnx/unicode_indexer.bin",
+      "sha256": "d5ac8d2859cecc756d3b2b264101553b4ffc4aa4839a8c2bb92d84e6f0f1c4c2"
+    },
+    {
+      "bytes": 132471364,
+      "path": "resources/supertonic-v1/onnx/vector_estimator.onnx",
+      "sha256": "b3f82ecd2e9decc4e2236048b03628a1c1d5f14a792ba274a59b7325107aa6a6"
+    },
+    {
+      "bytes": 101405066,
+      "path": "resources/supertonic-v1/onnx/vocoder.onnx",
+      "sha256": "19bd51f47a186069c752403518a40f7ea4c647455056d2511f7249691ecddf7c"
+    },
+    {
+      "bytes": 51760,
+      "path": "resources/supertonic-v1/voice_styles/F1.bin",
+      "sha256": "fb3ea9e1e707786bd117314d73868cda12ae63a35fe14644ec82d74787766cf3"
+    },
+    {
+      "bytes": 51760,
+      "path": "resources/supertonic-v1/voice_styles/F2.bin",
+      "sha256": "e5c66f51f76b125cbbcfc5e2ea9ce019c995bdf2fd27274b3f17f4caf3438f6f"
+    },
+    {
+      "bytes": 51760,
+      "path": "resources/supertonic-v1/voice_styles/F3.bin",
+      "sha256": "bc3fac08951769bce2c549fcbaaf56b7088c2cd1b56389f4df117bef293bca79"
+    },
+    {
+      "bytes": 51760,
+      "path": "resources/supertonic-v1/voice_styles/F4.bin",
+      "sha256": "89c01d8433e9245fe409a4f34c11244493b4b1d7e3e802e9745ee17589cd954b"
+    },
+    {
+      "bytes": 51760,
+      "path": "resources/supertonic-v1/voice_styles/F5.bin",
+      "sha256": "af7c13edb2d43cfc77a2786bb60fc3592435f2695d8941705c4af395c3db18fa"
+    },
+    {
+      "bytes": 51760,
+      "path": "resources/supertonic-v1/voice_styles/M1.bin",
+      "sha256": "4c5c6447d18c3813cc3bea155592ab09cbbf3de780772257532f6e112e8762af"
+    },
+    {
+      "bytes": 51760,
+      "path": "resources/supertonic-v1/voice_styles/M2.bin",
+      "sha256": "3b61b311acb5851651ec290d3f3791b32723492e532b3e1ea243a549697a2afc"
+    },
+    {
+      "bytes": 51760,
+      "path": "resources/supertonic-v1/voice_styles/M3.bin",
+      "sha256": "b5fb548d6ebb176619abc08ea7343b8405853a36af9f3abfa4cabb38b5a0bbbd"
+    },
+    {
+      "bytes": 51760,
+      "path": "resources/supertonic-v1/voice_styles/M4.bin",
+      "sha256": "8f075d31f78fdd5de712d65a0d32f17b55736d64bdf9bf7474bfaf6c7cac979e"
+    },
+    {
+      "bytes": 51760,
+      "path": "resources/supertonic-v1/voice_styles/M5.bin",
+      "sha256": "6892920fee52fc67cb6b6780b4f36b25bdff3675e8150f11ebe59b73b7042cd1"
+    },
+    {
+      "bytes": 11908,
+      "path": "scripts/convert_v1_mlprogram.py",
+      "sha256": "2d4cd18f539f2731796c3b266882fe43e4f2cd513e16ef0f3a829402e45ca65e"
+    },
+    {
+      "bytes": 4333,
+      "path": "scripts/download_models.py",
+      "sha256": "1484ea954b4046510e4dac3b844b6b434976db8ed9a2adaa2178834b99d902aa"
+    },
+    {
+      "bytes": 2080,
+      "path": "scripts/generate_manifest.py",
+      "sha256": "bb7260a41160367df56c71e9556100a90acfb38643c0cb30e9699f8a8a606c4e"
+    },
+    {
+      "bytes": 4069,
+      "path": "scripts/inspect_supertonic_v1.py",
+      "sha256": "b5730cfc8b2b23aaa78e4726e6f8bfa97da7a10ad23c8295233ffdf7852ea7f9"
+    },
+    {
+      "bytes": 37077,
+      "path": "scripts/onnx_rewrites.py",
+      "sha256": "a35e499f3e3c1185e3ceb755a01f7361aee6740764b6d9cb12ebeade670987d5"
+    },
+    {
+      "bytes": 3920,
+      "path": "scripts/push_to_huggingface.py",
+      "sha256": "dd37870e18d8a4ebc79228672ff0e7ec6229acc80128bb1b2f08ac762f634dfd"
+    },
+    {
+      "bytes": 5562,
+      "path": "tests/SupertonicV1CoreMLTests/PipelineSmokeTests.swift",
+      "sha256": "3d6f7f24dc5504493940286d7563cb82e51fa9b63fe0770e389b0d4751ab4e9e"
+    },
+    {
+      "bytes": 2923,
+      "path": "tests/test_coreml_models.py",
+      "sha256": "371f2891b6ec56daccd00287f2692d5719882004da47d0af2a098ef0e58afa89"
+    }
+  ],
+  "format": "coreml-mlprogram",
+  "name": "supertonic-v1-coreml"
+}

@@ -1,0 +1,13 @@
+This repository contains Core ML exports derived from Supertonic v1.
+
+Attribution:
+- Upstream model: Supertone/supertonic (OpenRAIL-M)
+- Upstream code and examples: supertone-inc/supertonic
+- Conversion approach and portions of conversion tooling adapted from
+  Nooder/supertonic-2-coreml (MIT)
+
+Local changes:
+- Fixed-shape Supertonic v1 ONNX rewrites for Core ML conversion.
+- Core ML ML Program packages for the four Supertonic v1 stages.
+- Python smoke tests and Swift reference pipeline skeleton.
+- Packaging metadata, manifest, and checksums for redistribution.

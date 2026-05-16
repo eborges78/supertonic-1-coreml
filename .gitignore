@@ -1,0 +1,20 @@
+.DS_Store
+.venv*/
+.coremltmp/
+__pycache__/
+*.pyc
+outputs/
+DerivedData/
+xcuserdata/
+.build/
+.swiftpm/
+test-artifacts/
+Package.resolved
+
+# Heavy artifacts hosted on Hugging Face — fetched by
+# scripts/download_models.py at install / CI time.
+models/supertonic-v1/coreml/
+resources/supertonic-v1/onnx/duration_predictor.onnx
+resources/supertonic-v1/onnx/text_encoder.onnx
+resources/supertonic-v1/onnx/vector_estimator.onnx
+resources/supertonic-v1/onnx/vocoder.onnx
